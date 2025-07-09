@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/putdotio-putio-mcp-server-badge.png)](https://mseep.ai/app/putdotio-putio-mcp-server)
+
 # putio-mcp-server
 MCP server for interacting with put.io
 
